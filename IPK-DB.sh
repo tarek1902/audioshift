@@ -2,7 +2,7 @@
 set -e
 
 BASE="https://raw.githubusercontent.com/tarek1902/audioshift/refs/heads/main"
-IPK="enigma2-plugin-extensions-audioshift-dreamos_all.ipk"
+IPK="enigma2-plugin-extensions-audioshift_v1.0_all.ipk"
 DEB="enigma2-plugin-extensions-audioshift-dreamos.deb"
 
 if command -v opkg >/dev/null 2>&1; then
